@@ -1,0 +1,13 @@
+{"date": "2026-11-20", "kind": "stock", "code": "SBA", "price": 56000.0, "change_pct": -1.75, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "stock", "code": "BCG", "price": 19000.0, "change_pct": 2.65, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "stock", "code": "ENSA", "price": 23500.0, "change_pct": 0.43, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "stock", "code": "BAI", "price": 96000.05, "change_pct": 1.32, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "stock", "code": "BFA", "price": 100000.0, "change_pct": 2.04, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OJ15G31A", "price": 101.9, "change_pct": -0.09, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OJ15I31A", "price": 105.0, "change_pct": 6.06, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "corp_bond", "code": "BAIODOFA", "price": 118.0, "change_pct": 2.61, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OG12F29A", "price": 100.0, "change_pct": 3.09, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OJ08M30A", "price": 100.0, "change_pct": -1.96, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "ON07A32A", "price": 115.0, "change_pct": -0.65, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OI15I29A", "price": 87.0, "change_pct": 2.35, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
+{"date": "2026-11-20", "kind": "ot", "code": "OH15I28C", "price": 100.7, "change_pct": 0.7, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-11-20T22:49:21Z"}
