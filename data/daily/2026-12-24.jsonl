@@ -1,0 +1,10 @@
+{"date": "2026-12-24", "kind": "stock", "code": "UNTL", "price": 27050.0, "change_pct": -0.18, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "stock", "code": "SBA", "price": 56001.0, "change_pct": -1.23, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "stock", "code": "BAI", "price": 90000.0, "change_pct": -1.1, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "stock", "code": "BDV", "price": 100000.0, "change_pct": -0.99, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "corp_bond", "code": "EL15G34A", "price": 99.0, "change_pct": 0.02, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "corp_bond", "code": "BAIODOFA", "price": 117.0, "change_pct": 2.63, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "ot", "code": "OJ10G28B", "price": 98.08, "change_pct": -1.92, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "ot", "code": "OJ15D31A", "price": 100.0, "change_pct": 11.11, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "ot", "code": "OJ15I31A", "price": 102.5, "change_pct": -0.97, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
+{"date": "2026-12-24", "kind": "ot", "code": "OJ15U31A", "price": 102.6, "change_pct": 2.6, "source": "https://www.bodiva.ao/estatistica/dashboard", "scraped_at": "2026-12-24T21:33:47Z"}
